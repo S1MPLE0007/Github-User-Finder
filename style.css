@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;400&display=swap');
+
+:root {
+    --primary-color: #0B132B;
+    --secondary-color: #6290C3;
+    --tertiary-color: #3A506B;
+    --pri-text-color: #090C08;
+    --sec-Text-color: #e7e5e5;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--primary-color);
+    color: var(--pri-text-color);
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.user-form {
+    width: 100%;
+    max-width: 700px;
+}
+
+.user-form input {
+    width: 100%;
+    display: block;
+    background-color: var(--secondary-color);
+    border: none;
+    color: var(--pri-text-color);
+    padding: 1rem;
+    margin-bottom: 2rem;
+    font-family: inherit;
+    font-size: 1rem;
+    box-shadow: 0 5px 10px rgba(154, 160, 185, 0.05),
+      0 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+.user-form input::placeholder {
+    color: var(--sec-Text-color);
+}
+
+.user-form input:focus {
+    outline: none;
+}
+
+.card {
+    background-color: var(--secondary-color);
+    max-width: 800px;
+    border-radius: 20px;
+    box-shadow: 0 5px 10px rgba(154, 160, 185, 0.05),
+      0 15px 40px rgba(0, 0, 0, 0.1);
+    display: flex;
+    padding: 3rem;
+    margin: 0 1.5rem;
+}
+
+.avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 10px solid var(--tertiary-color);
+}
+
+.user-info {
+    margin-left: 2rem;
+    color: #eee;
+}
+
+.user-info h2 {
+    margin-top: 0;
+}
+
+.user-info ul {
+    display: flex;
+    padding: 0;
+    max-width: 400px;
+    justify-content: space-between;
+    list-style-type: none;
+}
+
+.user-info ul li {
+    display: flex;
+    align-items: center;
+}
+
+.user-info ul li strong {
+   margin-right: 0.5rem;
+   font-size: 0.9rem;
+}
+
+.repo {
+    color: var(--sec-text-color);
+    background-color: var(--tertiary-color);
+    font-size: 0.7rem;
+    text-decoration: none;
+    padding: 0.25rem 0.5rem;
+    margin-right: 0.5rem;
+    margin-bottom: 0.5rem;
+    display: inline-block;
+    border-radius: 4px;
+}
+
+@media (max-width : 500px) {
+    .card {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .user-form {
+        max-width: 400px;
+    }
+}
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+
